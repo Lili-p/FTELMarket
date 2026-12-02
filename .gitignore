@@ -1,4 +1,6 @@
-bin/
+﻿bin/
 obj/
+logs/
+*.db
 *-shm
 *-wal
